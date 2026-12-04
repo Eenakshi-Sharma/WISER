@@ -1,0 +1,16 @@
+WISER FIX: Hire vs. Reskill and Training ROI buttons
+
+This version fixes the form submission behavior for both calculators.
+The buttons now submit their own forms, and JavaScript explicitly prevents
+browser navigation/reload before calling the FastAPI endpoints.
+
+To apply:
+1. Close the old WISER browser tab.
+2. Stop the backend by clicking its black terminal window and pressing Ctrl+C.
+3. Extract this ZIP into a NEW folder (or replace the old project folder).
+4. Run start-wiser.bat from the new WISER-Full-Stack folder.
+5. In VS Code, open the new WISER-Full-Stack folder.
+6. Open frontend/index.html and choose Open with Live Server.
+7. Try Hire vs. Reskill > Compare options and Training & ROI > Calculate ROI.
+
+Keep the backend terminal open while using WISER.
